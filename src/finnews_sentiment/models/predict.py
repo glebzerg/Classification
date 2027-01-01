@@ -28,7 +28,7 @@ def predict_sentiment(texts: str | list[str], model: Pipeline) -> list[str]:
 def predict_for_file(source: Path, dest: Path, model: Pipeline) -> None:
     if source.resolve() == dest.resolve():
         raise ValueError("Укажите другой файл для результатов")
-    df = pd.read_csv(source, dtype=str, keep_default_na=False)
+    df = pd.read_csv(source, dtype=str, keep_default_na=False, skip_blank_lines=False)
     if "text" not in df or "pred_sentiment" in df:
         raise ValueError("Нужен столбец text и свободное имя pred_sentiment")
     df["pred_sentiment"] = predict_sentiment(df.text.tolist(), model)

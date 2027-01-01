@@ -22,6 +22,15 @@ class PredictionTests(unittest.TestCase):
         self.assertEqual(predict_sentiment(["Profit rose by 30%.", "Profit fell by 30%."],
                                            self.model), ["positive", "negative"])
 
+    def test_blank_csv_row_stops_before_writing(self):
+        with TemporaryDirectory() as tmp:
+            src = Path(tmp) / "in.csv"
+            dest = Path(tmp) / "out.csv"
+            src.write_text("text\nProfit rose.\n\nProfit fell.\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "№2"):
+                predict_for_file(src, dest, self.model)
+            self.assertFalse(dest.exists())
+
     def test_file_keeps_columns_and_order(self):
         with TemporaryDirectory() as tmp:
             src = Path(tmp) / "in.csv"

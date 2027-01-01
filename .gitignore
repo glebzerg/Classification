@@ -10,3 +10,4 @@ docs/superpowers/
 models/baseline.joblib
 reports/test_predictions.csv
 reports/errors.csv
+/dist/
