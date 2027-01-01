@@ -1,0 +1,32 @@
+Ошибок 191 из 968 (19.7%)
+Разметка → прогноз. До трёх примеров на каждую пару.
+
+negative → neutral (27)
+Nokia s U.S. shares were 3.3 percent lower at $ 12.73 by 1750 GMT .
+Finnish construction company YIT is reducing the number of start-ups of market-financed residential units in 2007 to about 2,300 from the previously announced 2,700 .
+According to Swedish authorities , traces of the very toxic osmium tetroxide have been found on the coast of Per+ñmeri , the Northernmost part of the Gulf of Bothnia .
+
+negative → positive (4)
+Finnish power supply solutions and systems provider Efore Oyj said its net loss widened to 3.2 mln euro $ 4.2 mln for the first quarter of fiscal 2006-2007 ending October 31 , 2007 from 900,000 euro $ 1.2 mln for the same period of fiscal 2005-06 .
+`` Those uncertainties cloud the long-term outlook . ''
+We have also cut our price projections for paper and packaging , '' an analyst with Goldman Sachs said on a note on Monday .
+
+neutral → negative (23)
+Net profit in the same period in 2006 was (  x20ac ) 172 million .
+Sales fell abroad but increased in Finland .
+The result before taxes was a loss of 25.0 million euros .
+
+neutral → positive (53)
+Finnish food company Raisio Oyj HEL : RAIVV said on Friday it has wrapped up the divestment of its margarine operations to US sector player Bunge Ltd NYSE : BG for EUR80m USD119 .2 m .
+I thank Jarmo Ukonaho warmly for his contribution and wish him all the best in the future challenges . ''
+Three students from Universiti Sains Malaysia have won a study trip to Helsinki .
+
+positive → negative (7)
+According to Finnish insurance companies Tapiola , Local Insurance Group ( L+ñhivakuutus ) , and Pohjola the two fierce storms at the end of July and in the beginning of August 2010 that felled trees around Finland have speeded up sales of forest insurance .
+Loss after taxes amounted to EUR 1.2 mn compared to a loss of 2.6 mn .
+These moderate but significant changes resulted in a significant 24-32 % reduction in the estimated CVD risk .
+
+positive → neutral (77)
+This new representation extends Comptel 's global presence to a total of 18 countries , serving over 250 customers in over 80 countries worldwide .
+Elisa said mobile subscriptions grew 7 percent during 2007 , mainly because of customers adopting so-called third generation mobile technology .
+Furthermore , Novator Finland Oy has entered into a securities lending agreement , whereby Novator Finland Oy will hold directly the same amount of shares that are underlying of the OMX market forwards from May 23 through May 26 , 2008 .
