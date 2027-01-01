@@ -1,0 +1,12 @@
+.venv/
+.uv-cache/
+.mpl/
+__pycache__/
+*.py[cod]
+data/raw/
+data/processed/
+.superpowers/
+docs/superpowers/
+models/baseline.joblib
+reports/test_predictions.csv
+reports/errors.csv

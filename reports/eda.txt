@@ -1,0 +1,50 @@
+Размер таблицы (4846, 2)
+Типы
+text         string[python]
+sentiment    string[python]
+Пропуски
+text         0
+sentiment    0
+Повторы строк 6
+Повторы текстов 8
+sentiment
+negative     604
+neutral     2879
+positive    1363
+Символы
+count    4846.0
+mean      128.1
+std        56.5
+min         9.0
+25%        84.0
+50%       119.0
+75%       163.0
+max       315.0
+Слова
+count    4846.0
+mean       23.1
+std        10.0
+min         2.0
+25%        16.0
+50%        21.0
+75%        29.0
+max        81.0
+Первые пять строк
+                                                                                                                                                                                                                                text sentiment
+                                                                                                     According to Gran , the company has no plans to move all production to Russia , although that is where the company is growing .   neutral
+                                      Technopolis plans to develop in stages an area of no less than 100,000 square meters in order to host companies working in computer technologies and telecommunications , the statement said .   neutral
+The international electronic industry company Elcoteq has laid off tens of employees from its Tallinn facility ; contrary to earlier layoffs the company contracted the ranks of its office workers , the daily Postimees reported .  negative
+                      With the new production plant the company would increase its capacity to meet the expected increase in demand and would improve the use of raw materials and therefore increase the production profitability .  positive
+                         According to the company 's updated strategy for the years 2009-2012 , Basware targets a long-term net sales growth in the range of 20 % -40 % with an operating profit margin of 10 % -20 % of net sales .  positive
+negative
+The international electronic industry company Elcoteq has laid off tens of employees from its Tallinn facility ; contrary to earlier layoffs the company contracted the ranks of its office workers , the daily Postimees reported .
+A tinyurl link takes users to a scamming site promising that users can earn thousands of dollars by becoming a Google ( NASDAQ : GOOG ) Cash advertiser .
+neutral
+According to Gran , the company has no plans to move all production to Russia , although that is where the company is growing .
+Technopolis plans to develop in stages an area of no less than 100,000 square meters in order to host companies working in computer technologies and telecommunications , the statement said .
+positive
+With the new production plant the company would increase its capacity to meet the expected increase in demand and would improve the use of raw materials and therefore increase the production profitability .
+According to the company 's updated strategy for the years 2009-2012 , Basware targets a long-term net sales growth in the range of 20 % -40 % with an operating profit margin of 10 % -20 % of net sales .
+Выводы
+Преобладает класс neutral (59.4%). Для сравнения моделей каждому классу дадим равный вес в Macro F1.
+Типичная длина предложения по медиане — 21 слов. Перед разделением данных проверим повторы и противоречия разметки.
